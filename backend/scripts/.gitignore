@@ -1,0 +1,25 @@
+# Bagimliliklar
+node_modules/
+
+# Gizli ortam degiskenleri
+.env
+.env.*
+!.env.example
+
+# Expo
+.expo/
+.expo-shared/
+
+# Build dosyalari
+dist/
+build/
+web-build/
+
+# Log dosyalari
+*.log
+
+# Sistem dosyalari
+.DS_Store
+Thumbs.db
+# Git yedek dosyalari
+*.bundle
